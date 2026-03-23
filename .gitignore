@@ -1,0 +1,4 @@
+# Make sure .env is not committed
+.env
+.venv/
+__pycache__/
